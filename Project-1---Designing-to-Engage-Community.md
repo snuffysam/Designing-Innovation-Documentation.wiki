@@ -64,5 +64,26 @@ We then created our three personas, using the emotion mappings as a baseline. We
 We then fleshed out our product idea. The concept was an website/app where communities for any interest, no matter how obscure, can be created. Using the app, you can schedule real life meetups with people who share the same interests as you. This would give you points in a game.
 
 # WEEK 5 (September 17, 2018 - September 24, 2018)
+Using feedback from class, we decided to take our project in a different direction. Rather than letting users create any community, we would focus specifically on engaging the movie-loving community. To determine which areas to focus most heavily on, we did a bullseye mapping for our project:
+
+![Bullseye Mapping](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/bullseyeActivity.png)
+
+With this, we had decided on a concept for our project. We would use a social/icebreaker game to encourage interactions between movie lovers. The initial incentive for signing up would be discount movie tickets, but as users continued to go to movies together they would become friends with each other. We created this concept poster to describe our idea:
+
+![Concept Poster](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/conceptPoster.png)
+
+From there, we created our key scenarios. As one of our primary goals was encouraging people to come back again and again, our main focus in the scenarios was showing how the experience of using the app would change over weeks or months.
+
+[You can read through our key scenarios in full here.](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/keyScenarios.txt)
+
+We then took our first three scenarios and turned them into storyboards, to show the progression from week to week visually.
+
+![Storyboard 1](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/storyboard1.png)
+
+![Storyboard 2](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/storyboard2.png)
+
+![Storyboard 3](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/storyboard3.png)
 
 # WEEK 6 (September 24, 2018 - October 1, 2018)
+
+# WEEK 7 (October 1, 2018 - October 8, 2018)
