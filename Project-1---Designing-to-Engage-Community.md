@@ -85,5 +85,8 @@ We then took our first three scenarios and turned them into storyboards, to show
 ![Storyboard 3](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/storyboard3.png)
 
 # WEEK 6 (September 24, 2018 - October 1, 2018)
+The next step was to begin work on a prototype. After plotting out the work we'd have to do, we decided to show three different scenarios in our user flow, but only have one scenario shown in our prototype.
+
+[Here is a link to the user flow and interactive prototype.](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/userFlow%20%26%20Prototyping%20.sketch)
 
 # WEEK 7 (October 1, 2018 - October 8, 2018)
