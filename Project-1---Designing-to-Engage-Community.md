@@ -97,3 +97,5 @@ In class, major issues that were brought up involved the creepiness factor in "r
 [You can watch the video of that outside user test here.](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/userTestVideo.mov)
 
 From there, we tweaked our prototype. We added more UI elements to make interaction clearer. We also switched out the star rating system for an "add as friend" system. Finally, we added a button for the user to access their profile, though we did not add any functionality to this button.
+
+[The updated prototype can be downloaded here.](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/userFlow%20%26%20Prototyping_UPDATED.sketch)
