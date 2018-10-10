@@ -90,3 +90,10 @@ The next step was to begin work on a prototype. After plotting out the work we'd
 [Here is a link to the user flow and interactive prototype.](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/userFlow%20%26%20Prototyping%20.sketch)
 
 # WEEK 7 (October 1, 2018 - October 8, 2018)
+Our final step of the project was user testing and tweaking.
+
+In class, major issues that were brought up involved the creepiness factor in "rating" people, the logistics of paying for the movie ticket, unclear UI elements, and the possibility of being paired up with people who could make the user feel unsafe. Outside of class, another issue brought up was that our prototype was not interactive enough - feeling more like a slideshow.
+
+[You can watch the video of that outside user test here.](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/userTestVideo.mov)
+
+From there, we tweaked our prototype. We added more UI elements to make interaction clearer. We also switched out the star rating system for an "add as friend" system. Finally, we added a button for the user to access their profile, though we did not add any functionality to this button.
