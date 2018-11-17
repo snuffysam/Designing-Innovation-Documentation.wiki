@@ -45,3 +45,6 @@ Then, we looked at other designs in the world to see what could inform our line 
 
 [The US Department of Justice 2015 Guideline on Identifying and Preventing Gender Bias in Law Enforcement Response to Sexual Assault and Domestic Violence](https://www.justice.gov/opa/file/799366/download) creates a broad overview of how police can improve their response to DV/SA reports. Police have started to change their policies in response to this guideline, but only recently (three years after the document’s release). Additionally, the document is too general, and doesn't help law enforcement agencies handle marginalized communities particularly well. Using the survey data and some interactive design, we could make a application that better aids officers in their responses.
 # WEEK 3 (October 22, 2018 - October 29, 2018)
+# WEEK 4 (October 29, 2018 - November 5, 2018)
+# WEEK 5 (November 5, 2018 - November 12, 2018)
+# WEEK 6 (November 12, 2018 - November 19, 2018)
