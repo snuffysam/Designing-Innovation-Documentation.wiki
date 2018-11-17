@@ -1,7 +1,7 @@
 # WEEKS 1-2 (October 8, 2018 - October 22, 2018)
 In class, we learned about the COURAGE project. From the COURAGE in Policing Project memorandum:
 
-The COURAGE in Policing Project (COURAGE = Community Oriented and United
+`The COURAGE in Policing Project (COURAGE = Community Oriented and United
 Responses to Address Gender Violence and Equality), run by the University of Miami School of
 Law Human Rights Clinic, collaborates with community-based organizations, police departments,
 and national leaders on gender violence and policing with the goal of enhancing law enforcement
@@ -10,7 +10,7 @@ and global focus due to interest in improving law enforcement responses to gende
 (specifically, domestic violence and sexual assault (DV and SA)) by local, national, and global
 advocates. The Human Rights Clinic is currently working to map domestic violence policies and
 sexual assault both in the United States and throughout the world in order to identify good practices
-and increase accountability.
+and increase accountability.`
 
 As a class, we determined who the stakeholders would be. By determining who would be affected by our project, we could better figure out where we would make improvements.
 ![Stakeholder Mapping](https://github.com/snuffysam/Designing-Innovation-Documentation/blob/master/1008_stakeholders.jpg)
@@ -21,11 +21,15 @@ Some members of our group also attended the COURAGE roundtable discussion. From 
 
 We also had interviews with key stakeholders Rosie Hidalgo and Damian Gonzales.
 
-Rosie serves as the Senior Director of Public Policy for Casa de Esperanza: National Latin at Network for Healthy Families and Communities (Casa/NLN). Rosie previously served as the Deputy Director for Policy at the Office on Violence Against Women (OVW) at the U.S. Department of Justice. Prior to working at OVW, Rosie had worked as the National Policy Director at Casa/NLN and served on the Steering Committee of the National Task Force to End Sexual and Domestic Violence where she played an active role in national advocacy efforts to reauthorize the Violence Against Women Act (VAWA) in 2013. Rosie previously worked at the National Latino Alliance for the Elimination of Domestic Violence and as an attorney at legal services programs for low-income families in New York City and in Northern Virginia. Rosie, the daughter of immigrants from Cuba, has spent a total of ten years as an adult living in three different countries in Latin America, including living in the Dominican Republic from 2002-2006, where she helped establish and coordinate a community-based domestic violence prevention and intervention network and worked as a consultant for the World Bank on social services reforms. Rosie received her undergraduate degree from Georgetown University and her law degree from New York University School of Law. In 2015 Rosie received the 20/20 Vision Award from the American Bar Association Commission on Domestic and Sexual Violence.
+[From the National Latino Network:](https://nationallatinonetwork.org/en-about-us/staff)
 
-The most important thing we learned from Hidalgo (from our point of view) was the three legs of creating change. Getting a law passed is only the first step. The second step is making sure services are available, that police and the courts are properly trained. The third leg is changing the social norms - to create a culture that looks down upon the perpetrators of DV/SA, rather than the victims.
+`Rosie serves as the Senior Director of Public Policy for Casa de Esperanza: National Latin at Network for Healthy Families and Communities (Casa/NLN). Rosie previously served as the Deputy Director for Policy at the Office on Violence Against Women (OVW) at the U.S. Department of Justice. Prior to working at OVW, Rosie had worked as the National Policy Director at Casa/NLN and served on the Steering Committee of the National Task Force to End Sexual and Domestic Violence where she played an active role in national advocacy efforts to reauthorize the Violence Against Women Act (VAWA) in 2013. Rosie previously worked at the National Latino Alliance for the Elimination of Domestic Violence and as an attorney at legal services programs for low-income families in New York City and in Northern Virginia. Rosie, the daughter of immigrants from Cuba, has spent a total of ten years as an adult living in three different countries in Latin America, including living in the Dominican Republic from 2002-2006, where she helped establish and coordinate a community-based domestic violence prevention and intervention network and worked as a consultant for the World Bank on social services reforms. Rosie received her undergraduate degree from Georgetown University and her law degree from New York University School of Law. In 2015 Rosie received the 20/20 Vision Award from the American Bar Association Commission on Domestic and Sexual Violence.`
 
-Damian Gonzalez is a second-year law student at the University of Miami School of Law with an interest in public policy, litigation, and government. He graduated cum laude from the University of Florida with degrees in Journalism and Political Science with an emphasis in American Politics. Damian Gonzalez is a part of the COURAGE in Policing Project works to enhance the law enforcement response to domestic violence and sexual assault, in partnership with community-based organizations, police departments, and national leaders.
+The most important thing we learned from Rosie Hidalgo (from our point of view) was the three legs of creating change. Getting a law passed is only the first step. The second step is making sure services are available, that police and the courts are properly trained. The third leg is changing the social norms - to create a culture that looks down upon the perpetrators of DV/SA, rather than the victims.
+
+[From the HOPE Miami Scholars website:](https://issuu.com/miamilaw/docs/hope_miami_scholars_2019-2021)
+
+`Damian Gonzalez is a second-year law student at the University of Miami School of Law with an interest in public policy, litigation, and government. He graduated cum laude from the University of Florida with degrees in Journalism and Political Science with an emphasis in American Politics. Damian Gonzalez is a part of the COURAGE in Policing Project works to enhance the law enforcement response to domestic violence and sexual assault, in partnership with community-based organizations, police departments, and national leaders.`
 
 Damian talked about COURAGE's goal of bridging the gap between communities and police. One way this could be done (as suggested by a City of Miami police major) was to use surveys. These surveys would be administered by COURAGE to marginalized communities, and would be used to figure out how the relationship between the police and different demographics should play out. However, COURAGE was having trouble figuring out a way to disseminate the surveys in a way that would be efficient and wouldn't re-traumatize survivors.
 
